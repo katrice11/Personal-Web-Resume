@@ -79,7 +79,7 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--accent); outlin
   text-decoration: none;
 }
 .site-nav a:hover { background: var(--accent-soft); color: var(--accent); }
-#home, #about, #education, #skills, #achievements, #references, #contact { scroll-margin-top: 88px; }
+#home, #about, #education, #skills, #achievements, #references, #contact, #application-letter { scroll-margin-top: 88px; }
 
 /* Hero */
 .hero {
@@ -215,6 +215,28 @@ ul.plain li::before { content: ""; position: absolute; left: 0; top: .7em; width
 .contact-overview .contact-details { padding: 28px 30px; }
 .contact-overview .contact-details h3 { margin-bottom: 14px; font-size: clamp(1.35rem, 2.2vw, 1.7rem); }
 .contact-overview p { font-size: 1.15rem; }
+.application-letter { padding: clamp(32px, 5vw, 64px); }
+.application-letter h2 {
+  margin-bottom: 28px;
+  color: var(--accent);
+  font-size: clamp(1.6rem, 3vw, 2.2rem);
+  letter-spacing: .04em;
+}
+.letter-sender {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
+  margin-bottom: 28px;
+  font-style: normal;
+}
+.letter-date { margin-bottom: 24px; }
+.letter-recipient { margin-bottom: 20px; }
+.letter-address { margin-top: 8px; line-height: 1.6; overflow-wrap: anywhere; }
+.letter-subject { margin-bottom: 24px; }
+.application-letter > p, .letter-signoff p { font-size: 1.05rem; line-height: 1.8; }
+.application-letter > p { margin-bottom: 20px; }
+.letter-signoff { display: flex; flex-direction: column; gap: 12px; margin-top: 28px; }
 
 .edu { display: flex; justify-content: space-between; gap: 6px 16px; flex-wrap: wrap; }
 .edu .where { flex: 1 1 260px; min-width: 0; }
